@@ -38,7 +38,7 @@ Options:
   --help               Show this message and exit.
 ```
 - Take a note of the computer's IP address and make sure that it is reachable.
-- Visit `http://<YOUR-IP-ADDRESS>:9696/primary` from the other device (or `http://localhost:9696/primary` on the same PC).
+- Visit `http://<YOUR-IP-ADDRESS>:6969/primary` from the other device (or `http://localhost:6969/primary` on the same PC).
 - Take a look at the different themes available, refresh the monitor or print reports when needed.
 - Select processes to open up modals - `TERMINATE`, `KILL`, `SUSPEND` and `RESUME` processes at will.
 - Press **`[Ctrl+C]`** on the terminal to stop the SYSMON server.
