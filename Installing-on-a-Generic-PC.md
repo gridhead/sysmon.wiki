@@ -4,7 +4,7 @@ The x86_64 instruction set is considered when talking about Generic PC. Both the
 ## Executing as an application
 You may run SYSMON as an application on Generic PC with either of the following two ways.
 
-### Using the **`sysmon`** binary
+### Using the packaged binary
 - Download the latest binary from the [**releases**](https://github.com/t0xic0der/sysmon/releases) page.
 - Make the binary **executable** by running `sudo chmod +x WebStationSYSMON`.
 - **Execute** the binary with `./WebStationSYSMON -p 6969 -6`. This runs the webserver at port 6969 and is accessible via all IPv4 and IPv6 addresses.
@@ -47,7 +47,7 @@ Options:
 ## Executing `sysmon` as a service
 You may run SYSMON as a service on Generic PC in the following way.
 
-### Using the **`sysmon`** binary
+### Using the packaged binary
 - Download the latest binary from the [**releases**](https://github.com/t0xic0der/sysmon/releases) page.
 - Install `nano` text editor with your GNU/Linux distribution-specific package managers if not already installed.
 - Execute `sudo nano /etc/systemd/system/WebStationSYSMON.service` and add the following lines.
