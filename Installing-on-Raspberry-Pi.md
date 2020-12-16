@@ -34,7 +34,7 @@ The following devices were tested for support.
     10. **`[aarch64]`** Ubuntu 20.04 LTS
     11. **`[aarch64]`** Manjaro ARM
 
-I could not test on other single-board computers from Raspberry Pi Foundation and from other providers because I do not own them. Many distributions in the likes of Fedora ARM,were left untested but as long as you can get `python3` on your installation - SYSMON is most likely going to work. 
+I could not test on other single-board computers from Raspberry Pi Foundation and from other providers because I do not own them. Many distributions in the likes of Fedora ARM, were left untested but as long as you can get `python3` on your installation - SYSMON is most likely going to work. 
 
 ## Executing as an application
 You may run SYSMON as an application on Raspberry Pi in the following way.
